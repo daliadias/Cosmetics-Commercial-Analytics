@@ -1,11 +1,11 @@
-# MAC Cosmetics | Commercial Intelligence & Sales Analytics 
+# Commercial Intelligence & Sales Analytics 
 ## Project Access
 
 [Download the Interactive Excel Analytics Workbook](https://raw.githubusercontent.com/DALIADIAS/MAC-Cosmetics-Commercial-Analytics/main/MAC%20Cosmetics%20-%20Commercial%20Intelligence%20and%20Sales%20Analytics.xlsx)
 
 For the best interactive experience, download the workbook and open it using Microsoft Excel Desktop.
 
-This independent portfolio project uses synthetic retail data and is not affiliated with MAC Cosmetics.
+This independent portfolio project uses synthetic retail data and is not affiliated with any cosmeticsCosmetics.
 
 ## Table of Contents
 
@@ -253,7 +253,7 @@ For the best interactive experience, open the workbook using Microsoft Excel Des
 
 This independent portfolio project uses synthetic retail data for educational and professional demonstration purposes.
 
-The dataset does not represent actual MAC Cosmetics financial or commercial performance. This project is not affiliated with or endorsed by MAC Cosmetics.
+The dataset does not represent actual Cosmetics brand financial or commercial performance. This project is not affiliated with or endorsed by any Cosmetics brand.
 
 ## Author
 
