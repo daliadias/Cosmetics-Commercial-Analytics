@@ -1,7 +1,7 @@
 # Commercial Intelligence & Sales Analytics 
 ## Project Access
 
-[Download the Interactive Excel Analytics Workbook](Cosmetics%20-%20Commercial%20Intelligence%20and%20Sales%20Analytics.xlsx)
+[Download the Interactive Excel Analytics Workbook](https://raw.githubusercontent.com/daliadias/Cosmetics-Commercial-Analytics/main/Cosmetics%20-%20Commercial%20Intelligence%20and%20Sales%20Analytics.xlsx)
 
 For the best interactive experience, download the workbook and open it using Microsoft Excel Desktop.
 
