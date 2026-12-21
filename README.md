@@ -162,6 +162,9 @@ Evaluates revenue generation and gross profitability across distribution channel
 ### 6. Weekly Revenue Drivers Analysis
 
 Analyses week-on-week changes in transaction volume and average revenue per transaction to understand the underlying drivers of revenue growth, identify commercial volatility and support data-driven sales strategies.
+![Weekly Revenue Drivers Analysis](Weekly%20Revenue%20Drivers%20Analysis.png)
+
+[View Weekly Revenue Drivers Analysis](Weekly%20Revenue%20Drivers%20Analysis.png)
 
 **Key Business Insights:**
 
