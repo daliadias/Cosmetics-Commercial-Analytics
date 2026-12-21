@@ -122,9 +122,9 @@ Evaluates geographical revenue distribution and gross profitability to identify 
 - Waterford records the lowest revenue and gross profit, highlighting an opportunity to investigate regional growth potential.
 - Gross profit margins remain relatively consistent across all six markets, at approximately 64%.
 
-![Regional Revenue and Profitability Analysis](Regional%20Revenue%20and%20Profitability%20Analysis.png)
+![Regional Revenue & Profit Analysis](Regional%20Revenue%20%26%20Profit%20Analysis.png)
 
-[View Regional Revenue and Profitability Analysis](Regional%20Revenue%20and%20Profitability%20Analysis.png)
+[View Regional Revenue & Profit Analysis](Regional%20Revenue%20%26%20Profit%20Analysis.png)
 
 
 ### 4. Category Analysis
