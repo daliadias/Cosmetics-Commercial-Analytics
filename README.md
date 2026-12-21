@@ -144,6 +144,7 @@ Evaluates revenue generation and gross profitability across product categories t
 
 ### Channel Performance Analysis
 Evaluates revenue generation and gross profitability across distribution channels to identify commercial strengths, channel dependencies and opportunities for sales optimisation.
+
 ![Revenue by Sales Channel](Revenue%20by%20Sales%20Channel.png)
 
 [View Revenue by Sales Channel](Revenue%20by%20Sales%20Channel.png)
