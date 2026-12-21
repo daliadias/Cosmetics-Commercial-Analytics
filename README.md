@@ -5,7 +5,7 @@
 
 For the best interactive experience, download the workbook and open it using Microsoft Excel Desktop.
 
-This independent portfolio project uses synthetic retail data and is not affiliated with any cosmeticsCosmetics.
+This independent portfolio project uses synthetic retail data and is not affiliated with any Cosmetics.
 
 ## Table of Contents
 
