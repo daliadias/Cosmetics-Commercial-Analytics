@@ -1,11 +1,11 @@
 # Commercial Intelligence & Sales Analytics 
 ## Project Access
 
-[Download the Interactive Excel Analytics Workbook](https://raw.githubusercontent.com/DALIADIAS/MAC-Cosmetics-Commercial-Analytics/main/MAC%20Cosmetics%20-%20Commercial%20Intelligence%20and%20Sales%20Analytics.xlsx)
+[Download the Interactive Excel Analytics Workbook](Cosmetics%20-%20Commercial%20Intelligence%20and%20Sales%20Analytics.xlsx)
 
 For the best interactive experience, download the workbook and open it using Microsoft Excel Desktop.
 
-This independent portfolio project uses synthetic retail data and is not affiliated with any Cosmetics.
+This independent portfolio project uses synthetic retail data and is not affiliated with any cosmetics brand.
 
 ## Table of Contents
 
@@ -81,7 +81,7 @@ Provides a comprehensive overview of commercial performance through interactive 
 [View Executive Dashboard](Executive%20Dashboard.png)
 
 
-*Note: All reported figures are based on synthetic data created for this independent analytics portfolio project and do not represent actual MAC Cosmetics financial performance.*
+*Note: All reported figures are based on synthetic data created for this independent analytics portfolio project and do not represent actual financial results for any cosmetics brand.*
 
 ## Analytical Framework
 ### 2. Product Performance Analysis
@@ -101,10 +101,10 @@ Evaluates product-level revenue and profit margins through a bubble chart to ide
 
 **Key Business Insights:**
 
-- MAC Lipglass achieves the highest profit margin at approximately 68.2%.
-- MAC Studio Fix Fluid generates the highest revenue.
-- MAC Matte Lipstick demonstrates a strong balance between revenue and profitability.
-- MAC Studio Radiance presents an opportunity for margin optimisation despite its high revenue contribution.
+- Lipglass achieves the highest profit margin at approximately 68.2%.
+- Studio Fix Fluid generates the highest revenue.
+- Matte Lipstick demonstrates a strong balance between revenue and profitability.
+- Studio Radiance presents an opportunity for margin optimisation despite its high revenue contribution.
 
 ![Product Profitability Matrix](Product%20Profitability%20Matrix.png)
 
@@ -249,7 +249,7 @@ Based on the simulated commercial performance analysis, the following recommenda
 
 ## Project File
 
-[Download the Excel Analytics Workbook](MAC%20Cosmetics%20-%20Commercial%20Intelligence%20and%20Sales%20Analytics.xlsx)
+[Download the Excel Analytics Workbook](Cosmetics%20-%20Commercial%20Intelligence%20and%20Sales%20Analytics.xlsx)
 
 For the best interactive experience, open the workbook using Microsoft Excel Desktop.
 
@@ -257,7 +257,7 @@ For the best interactive experience, open the workbook using Microsoft Excel Des
 
 This independent portfolio project uses synthetic retail data for educational and professional demonstration purposes.
 
-The dataset does not represent actual Cosmetics brand financial or commercial performance. This project is not affiliated with or endorsed by any Cosmetics brand.
+The dataset does not represent the financial or commercial performance of any real cosmetics brand. This project is not affiliated with or endorsed by any cosmetics brand.
 
 ## Author
 
