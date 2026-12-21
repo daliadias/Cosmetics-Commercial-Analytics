@@ -156,9 +156,6 @@ Evaluates revenue generation and gross profitability across distribution channel
 - Identify opportunities for channel-specific growth.
 - Support strategic resource allocation and distribution planning.
 
-![Channel Performance Analysis](Channel%20Performance%20Analysis.png)
-
-[View Channel Performance Analysis](Channel%20Performance%20Analysis.png)
 
 
 ### 6. Weekly Revenue Drivers Analysis
