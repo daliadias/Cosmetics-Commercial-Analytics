@@ -75,7 +75,7 @@ Provides a comprehensive overview of commercial performance through interactive 
 - Identification of the top five revenue-generating products.
 - Product profitability matrix comparing revenue, profit margins and units sold.
 - Executive-level commercial performance monitoring.
-
+  
 ![Executive Dashboard](Executive%20Dashboard.png)
 
 [View Executive Dashboard](Executive%20Dashboard.png)
