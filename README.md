@@ -249,7 +249,7 @@ Based on the simulated commercial performance analysis, the following recommenda
 
 ## Project File
 
-[Download the Excel Analytics Workbook](Cosmetics%20-%20Commercial%20Intelligence%20and%20Sales%20Analytics.xlsx)
+[Download the Interactive Excel Analytics Workbook](https://raw.githubusercontent.com/daliadias/Cosmetics-Commercial-Analytics/main/Cosmetics%20-%20Commercial%20Intelligence%20and%20Sales%20Analytics.xlsx)
 
 For the best interactive experience, open the workbook using Microsoft Excel Desktop.
 
