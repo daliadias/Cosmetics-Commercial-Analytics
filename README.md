@@ -182,11 +182,6 @@ Analyses week-on-week changes in transaction volume and average revenue per tran
 - Commercial volatility assessment.
 - Transaction volume and average transaction value analysis.
 
-![Weekly Revenue Drivers Analysis](Weekly%20Revenue%20Drivers%20Analysis.png)
-
-[View Weekly Revenue Drivers Analysis](Weekly%20Revenue%20Drivers%20Analysis.png)
-
-
 
 
 ## Data Preparation & Quality Assurance
